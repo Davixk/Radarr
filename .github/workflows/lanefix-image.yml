@@ -40,6 +40,6 @@ jobs:
           file: Dockerfile.lanefix
           platforms: linux/amd64
           push: true
-          tags: ghcr.io/${{ env.IMAGE_OWNER }}/radarr:v6.2.1.10461-fork29
+          tags: ghcr.io/${{ env.IMAGE_OWNER }}/radarr:v6.2.1.10461-fork30
           cache-from: type=gha
           cache-to: type=gha,mode=max
